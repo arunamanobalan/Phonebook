@@ -95,7 +95,7 @@ function searchContact() {
     );
 
     displayContact(filtered);
-    document.getElementById("search").value = " ";
+    // document.getElementById("search").value = " ";
 }
 
 function editCont(index){
@@ -114,5 +114,6 @@ function deleteCont(index){
     // Re-render the table
     displayContact(newList);
 }
+
 
 fetchContact();
